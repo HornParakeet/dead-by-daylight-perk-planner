@@ -1,0 +1,16 @@
+dead-by
+dead-by-windows
+dead-by-offline
+dead-by-tool
+dead-by-daylight
+perk-planner
+build-planner
+dbd-tools
+dead-by-build-planner
+dead-by-scenario-planner
+dead-by-stats-calculator
+dead-by-daylight-perk-planner
+dead-by-daylight-perk-planner-windows
+dead-by-perk-selection
+dead-by-teachable-checks
+dead-by-presets
